@@ -1,0 +1,20 @@
+{
+  "variant": {"N": 16, "Q": 0, "Y": 26, "V": 19, "d": 6},
+  "function": {"name": "HappyCat", "alpha": 0.125, "lower": -20.0, "upper": 20.0},
+  "budget": 30000,
+  "runs": 20,
+  "seed_base": 20260,
+  "main_series": "ga_adaptive",
+  "series": {
+    "ga_fixed": {
+      "method": "ga",
+      "ga": {"pop_size": 100, "sigma0": 4.0, "adaptive_sigma": false}
+    },
+    "ga_adaptive": {
+      "method": "ga",
+      "ga": {"pop_size": 100, "sigma0": 4.0, "adaptive_sigma": true,
+             "sigma_min": 0.001, "sigma_max": 10.0}
+    },
+    "random": {"method": "random", "batch": 50}
+  }
+}

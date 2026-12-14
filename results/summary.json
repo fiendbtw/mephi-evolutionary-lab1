@@ -1,0 +1,137 @@
+{
+  "config": {
+    "variant": {
+      "N": 16,
+      "Q": 0,
+      "Y": 26,
+      "V": 19,
+      "d": 6
+    },
+    "function": {
+      "name": "HappyCat",
+      "alpha": 0.125,
+      "lower": -20.0,
+      "upper": 20.0
+    },
+    "budget": 30000,
+    "runs": 20,
+    "seed_base": 20260,
+    "main_series": "ga_adaptive",
+    "series": {
+      "ga_fixed": {
+        "method": "ga",
+        "ga": {
+          "pop_size": 100,
+          "sigma0": 4.0,
+          "adaptive_sigma": false
+        }
+      },
+      "ga_adaptive": {
+        "method": "ga",
+        "ga": {
+          "pop_size": 100,
+          "sigma0": 4.0,
+          "adaptive_sigma": true,
+          "sigma_min": 0.001,
+          "sigma_max": 10.0
+        }
+      },
+      "random": {
+        "method": "random",
+        "batch": 50
+      }
+    }
+  },
+  "summary": {
+    "ga_fixed": {
+      "final_f": {
+        "best": 0.12112086982414394,
+        "mean": 0.2190376053343989,
+        "median": 0.21096220413487554,
+        "std": 0.053445944756329355,
+        "worst": 0.3261029429849746
+      },
+      "dist_to_opt": {
+        "best": 0.3839565369525837,
+        "mean": 0.8124368901470458,
+        "median": 0.7084626159008214,
+        "std": 0.3150616187505514,
+        "worst": 1.489548059917196
+      },
+      "groove_dev": {
+        "best": 1.5184459335237932e-05,
+        "mean": 0.000971387790067757,
+        "median": 0.0006381612962838012,
+        "std": 0.001046266412745445,
+        "worst": 0.004346616732345154
+      },
+      "time_s_mean": 0.06635712499983129,
+      "n_evals": 30000,
+      "generations": 306,
+      "success_rate_0.1": 0.0,
+      "median_evals_to_0.1": null,
+      "success_rate_0.05": 0.0,
+      "median_evals_to_0.05": null
+    },
+    "ga_adaptive": {
+      "final_f": {
+        "best": 0.05114160769864973,
+        "mean": 0.0803840030055533,
+        "median": 0.08181927065172626,
+        "std": 0.016295657224953887,
+        "worst": 0.11049619624703699
+      },
+      "dist_to_opt": {
+        "best": 0.3153991400849985,
+        "mean": 0.617687707436612,
+        "median": 0.6085163066101025,
+        "std": 0.14099601869409115,
+        "worst": 0.9293748789520138
+      },
+      "groove_dev": {
+        "best": 1.1190588633525067e-07,
+        "mean": 6.934229337840492e-06,
+        "median": 5.12149917053506e-06,
+        "std": 5.996184878277042e-06,
+        "worst": 2.090942926624706e-05
+      },
+      "time_s_mean": 0.07111032999982854,
+      "n_evals": 30000,
+      "generations": 306,
+      "success_rate_0.1": 0.85,
+      "median_evals_to_0.1": 20092.0,
+      "success_rate_0.05": 0.0,
+      "median_evals_to_0.05": null
+    },
+    "random": {
+      "final_f": {
+        "best": 1.6902512284457858,
+        "mean": 4.289039530037441,
+        "median": 4.150358032170357,
+        "std": 1.3117215200893786,
+        "worst": 6.365328516979165
+      },
+      "dist_to_opt": {
+        "best": 2.333767676651962,
+        "mean": 5.011396479550612,
+        "median": 4.876855827619225,
+        "std": 1.1542261038302661,
+        "worst": 6.7393156347288
+      },
+      "groove_dev": {
+        "best": 0.9305968301576879,
+        "mean": 23.390436115817177,
+        "median": 20.518757256907733,
+        "std": 14.254666312743812,
+        "worst": 51.81975293868755
+      },
+      "time_s_mean": 0.029326460000083897,
+      "n_evals": 30000,
+      "generations": 600,
+      "success_rate_0.1": 0.0,
+      "median_evals_to_0.1": null,
+      "success_rate_0.05": 0.0,
+      "median_evals_to_0.05": null
+    }
+  }
+}
